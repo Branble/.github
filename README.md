@@ -1,6 +1,6 @@
  <div align="center">
 
-  <img src="./assets/branble-logo.png" alt="Branble Logo" width="280" />
+  <img src="/branble-dark-logo.png" alt="Branble Logo" width="280" />
 
   ### Build without boundaries.
 
